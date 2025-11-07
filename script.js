@@ -1,5 +1,4 @@
 window.addEventListener("load",function() {
-
   const ANIM_DURATION = 3000; // ms for average drawing
   const MAX_FRAME_DURATION = 20;
   const LSIDEMIN = 0.02;
