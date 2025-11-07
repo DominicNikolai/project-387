@@ -1,10 +1,9 @@
 window.addEventListener("load",function() {
-  const ANIM_DURATION = 3000; // ms for average drawing
+  const ANIM_DURATION = 3000; 
   const MAX_FRAME_DURATION = 20;
   const LSIDEMIN = 0.02;
   const LSIDEMAX = 0.05;
   const LWIDTH = 0.02;
-
   let rndSeed = 1;
 
   let canv, ctx;    // canvas and context
