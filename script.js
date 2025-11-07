@@ -1,5 +1,3 @@
-"use strict";
-
 window.addEventListener("load",function() {
 
   const ANIM_DURATION = 3000; // ms for average drawing
