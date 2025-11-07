@@ -5,9 +5,8 @@ window.addEventListener("load",function() {
   const LSIDEMAX = 0.05;
   const LWIDTH = 0.02;
   let rndSeed = 1;
-
-  let canv, ctx;    // canvas and context
-  let maxx, maxy;   // canvas dimensions
+  let canv, ctx; 
+  let maxx, maxy; 
   let nbx, nby;
   let uiv;
   let grid;
